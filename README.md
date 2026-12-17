@@ -26,7 +26,7 @@ npm run report           # open the HTML report from the last run
 
 I used Claude to help write the tests, explore the store with bugs, and draft the bug reports. I also had Codex review the repo to get a second opinion, and then I decided which suggestions to keep.
 
-One thing I rejected: Codex suggested adding a full checkout test. I didn't, because it wasn't part of the brief and it would create real orders on a shared site.
+One thing I rejected: Codex suggested adding a full checkout UI test. I didn't, because it wasn't part of the brief.
 
 One thing I changed: my API tests were first going to be about payment. I switched them to the cart, because payment on this site only checks the format of the details, so it wasn't really testing the money part.
 
